@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lei Maria da Penha — Portfólio | Anna Luiza Miranda Araújo</title>
+<meta name="description" content="Apresentação digital interativa sobre a importância da Lei Maria da Penha no combate à violência contra a mulher. Portfólio administrativo de Anna Luiza Miranda Araújo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Sorts+Mill+Goudy:ital@0;1&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23332B3D'/%3E%3Cpath d='M10 8h12M10 24h12M12 8v16M16 8v16M20 8v16' stroke='%239C7A4C' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+</head>
+<body class="is-loading">
+
+<!-- ============ CARREGAMENTO ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <div class="loader__mark">
+      <svg viewBox="0 0 44 52" aria-hidden="true">
+        <rect x="1" y="1" width="42" height="50" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M12 14h20M12 38h20M15 14v24M22 14v24M29 14v24" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        <path d="M14 9h16M14 43h16" stroke="currentColor" stroke-width="1.4"/>
+      </svg>
+      <span>Miranda</span>
+    </div>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+    <p class="loader__status">Carregando apresentação <span id="loaderPct">0</span>%</p>
+  </div>
+</div>
+
+<!-- ============ BARRA SUPERIOR ============ -->
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<header class="topbar">
+  <a class="brand" href="#capa" data-goto="0" aria-label="Voltar para a capa">
+    <svg class="brand__icon" viewBox="0 0 44 52" aria-hidden="true">
+      <rect x="1" y="1" width="42" height="50" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 14h20M12 38h20M15 14v24M22 14v24M29 14v24" stroke="currentColor" stroke-width="1.6" fill="none"/>
+      <path d="M14 9h16M14 43h16" stroke="currentColor" stroke-width="1.6"/>
+    </svg>
+    <span class="brand__name">Miranda</span>
+  </a>
+
+  <div class="topbar__right">
+    <span class="topbar__label" id="sectionLabel">Capa</span>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ APRESENTAÇÃO ============ -->
+<main class="deck" id="deck">
+
+  <!-- ---------- 01 CAPA ---------- -->
+  <section class="section section--cover is-active" id="capa" data-label="Capa" aria-label="Página 1: Capa">
+    <div class="cover__bg" aria-hidden="true">
+      <span class="orb orb--1"></span>
+      <span class="orb orb--2"></span>
+      <svg class="cover__scales" viewBox="0 0 520 460" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="260" cy="66" r="9"/>
+          <path d="M260 75v305"/>
+          <path d="M214 380h92"/>
+          <path d="M236 380c0-14 10-24 24-24s24 10 24 24"/>
+          <path d="M120 132h280"/>
+          <path d="M120 132 88 214M120 132l32 82M88 214h64"/>
+          <path d="M88 214c0 18 14 32 32 32s32-14 32-32"/>
+          <path d="M400 132l-32 82M400 132l32 82M368 214h64"/>
+          <path d="M368 214c0 18 14 32 32 32s32-14 32-32"/>
+          <path d="M170 250h180" opacity=".5"/>
+        </g>
+      </svg>
+      <div class="cover__rule" aria-hidden="true"></div>
+    </div>
+
+    <div class="wrap wrap--cover">
+      <div class="cover__seal reveal" style="--d:140" aria-hidden="true">
+        <svg viewBox="0 0 90 90" fill="none">
+          <circle cx="45" cy="45" r="43" stroke="currentColor" stroke-width="1"/>
+          <circle cx="45" cy="45" r="37.5" stroke="currentColor" stroke-width=".6" stroke-dasharray="2 4"/>
+          <path d="M29 28h32M29 62h32M33 33h24M33 57h24M39 33v24M45 33v24M51 33v24"
+                stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+        </svg>
+      </div>
+
+      <p class="eyebrow reveal" style="--d:220">Estudo de caso · Lei nº 11.340/2006</p>
+      <h1 class="cover__title">
+        <span class="reveal" style="--d:320">Lei Maria da Penha</span>
+      </h1>
+      <span class="cover__line reveal" style="--d:440" aria-hidden="true"></span>
+      <p class="cover__sub reveal" style="--d:520">A importância da Lei Maria da Penha<br>no combate à mulher.</p>
+
+      <div class="cover__foot reveal" style="--d:640">
+        <div class="cover__author">
+          <span class="cover__authorLabel">Apresentação de</span>
+          <strong>Anna Luiza Miranda Araújo</strong>
+        </div>
+        <button class="scroll-hint" data-goto="1" aria-label="Avançar para a introdução">
+          <span>Rolar para continuar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02 INTRODUÇÃO ---------- -->
+  <section class="section" id="introducao" data-label="Introdução" aria-label="Página 2: Introdução">
+    <div class="wrap">
+      <header class="band reveal">
+        <span class="band__num">02</span>
+        <h2>Introdução</h2>
+        <span class="band__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="grid grid--intro">
+        <article class="card card--feature reveal" style="--d:140">
+          <span class="card__kicker">Contextualização</span>
+          <h3>Quem é Maria da Penha</h3>
+          <p>Farmacêutica bioquímica cearense. Casou-se com Marco Antonio Heredia Viveros. Após alguns anos, o marido passou a agir de forma violenta com ela e suas filhas. A família viveu um ciclo constante de agressões, medo e ameaças.</p>
+          <div class="stat-row">
+            <div class="stat"><b>1983</b><span>duas tentativas de feminicídio</span></div>
+            <div class="stat"><b>2006</b><span>criação da Lei nº 11.340</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:260">
+          <span class="card__kicker">Proposta</span>
+          <h3>Por que este estudo</h3>
+          <p>Apresentar a origem da Lei Maria da Penha, os direitos que ela garante às mulheres e os desafios que ainda existem para a sua aplicação efetiva.</p>
+        </article>
+
+        <article class="card card--list reveal" style="--d:380">
+          <span class="card__kicker">Roteiro</span>
+          <h3>Panorama do trabalho</h3>
+          <ol class="index-list">
+            <li><i>1</i><span>Origem da Lei Maria da Penha</span></li>
+            <li><i>2</i><span>Importância da Lei</span></li>
+            <li><i>3</i><span>Contexto Histórico</span></li>
+            <li><i>4</i><span>Direitos garantidos</span></li>
+            <li><i>5</i><span>Desafios</span></li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 03 OBJETIVOS ---------- -->
+  <section class="section" id="objetivos" data-label="Objetivos" aria-label="Página 3: Objetivos">
+    <div class="wrap">
+      <header class="band reveal">
+        <span class="band__num">03</span>
+        <h2>Objetivos</h2>
+        <span class="band__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="grid grid--objetivos">
+        <article class="card card--hero reveal" style="--d:140">
+          <span class="card__kicker">Objetivo geral</span>
+          <p class="hero-quote">Combater a violência doméstica e familiar contra a mulher.</p>
+          <p class="hero-note">A lei criou medidas protetivas, assistência às vítimas e punições mais rigorosas para os agressores. Tornou-se um marco na proteção dos direitos das mulheres no Brasil.</p>
+        </article>
+
+        <article class="card reveal" style="--d:260">
+          <span class="card__kicker">Objetivos específicos</span>
+          <ul class="check-list">
+            <li>Criar medidas protetivas de urgência</li>
+            <li>Garantir assistência às vítimas</li>
+            <li>Aplicar punições mais rigorosas aos agressores</li>
+            <li>Consolidar a proteção dos direitos das mulheres</li>
+          </ul>
+        </article>
+
+        <article class="card card--dark reveal" style="--d:380">
+          <span class="card__kicker">Competências administrativas</span>
+          <p class="card__note">Competências trabalhadas na organização deste estudo.</p>
+          <ul class="tag-list">
+            <li>Organização e síntese de informações</li>
+            <li>Comunicação clara de conteúdo técnico</li>
+            <li>Pesquisa e análise documental</li>
+            <li>Ética e sensibilidade no tratamento do tema</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 04 DESENVOLVIMENTO ---------- -->
+  <section class="section" id="desenvolvimento" data-label="Desenvolvimento" aria-label="Página 4: Desenvolvimento">
+    <div class="wrap">
+      <header class="band reveal">
+        <span class="band__num">04</span>
+        <h2>Desenvolvimento</h2>
+        <span class="band__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="grid grid--dev">
+        <article class="card card--timeline reveal" style="--d:140">
+          <span class="card__kicker">Etapas do caso</span>
+          <h3>Do caso à lei</h3>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__year">1983</span>
+              <p>Sofreu duas tentativas de feminicídio: um tiro nas costas que a deixou paraplégica e uma tentativa de eletrocutação durante o banho.</p>
+            </li>
+            <li>
+              <span class="timeline__year">1994</span>
+              <p>Publicou o livro <em>Sobrevivi… posso contar</em>. O processo judicial havia durado muitos anos sem punição efetiva.</p>
+            </li>
+            <li>
+              <span class="timeline__year">2001</span>
+              <p>O Brasil foi responsabilizado pela OEA por negligência no caso. A pressão internacional levou à criação da lei.</p>
+            </li>
+            <li>
+              <span class="timeline__year">2006</span>
+              <p>Foi sancionada a Lei nº 11.340/2006 — a Lei Maria da Penha.</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="card card--laws reveal" style="--d:260">
+          <span class="card__kicker">Contexto histórico</span>
+          <h3>Evolução das leis de proteção à mulher no Brasil</h3>
+          <ol class="laws">
+            <li><b>1916</b><span><strong>Código Civil</strong> colocava o marido como chefe da família e limitava os direitos da mulher.</span></li>
+            <li><b>1962</b><span><strong>Estatuto da Mulher Casada</strong> garantia maior autonomia e direito ao trabalho sem autorização do marido.</span></li>
+            <li><b>1988</b><span><strong>Constituição Federal</strong> assegurou a igualdade entre homens e mulheres.</span></li>
+            <li><b>1994</b><span><strong>Convenção de Belém do Pará</strong> reconheceu a violência contra a mulher como violação dos direitos humanos.</span></li>
+            <li><b>2006</b><span><strong>Lei Maria da Penha</strong> fortaleceu o combate à violência doméstica.</span></li>
+            <li><b>2015</b><span><strong>Lei do Feminicídio</strong> tornou mais rigorosa a punição a crimes motivados por gênero.</span></li>
+            <li><b>2018</b><span><strong>Criminalização</strong> da importunação sexual.</span></li>
+            <li><b>2024</b><span><strong>Lei Bárbara Penha</strong> ampliou a proteção às vítimas de violência doméstica.</span></li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 05 FERRAMENTAS E CONHECIMENTOS ---------- -->
+  <section class="section" id="ferramentas" data-label="Ferramentas" aria-label="Página 5: Ferramentas e conhecimentos">
+    <div class="wrap">
+      <header class="band reveal">
+        <span class="band__num">05</span>
+        <h2>Ferramentas e conhecimentos</h2>
+        <span class="band__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="grid grid--tools">
+        <article class="card reveal" style="--d:140">
+          <span class="card__kicker">Ferramenta 01</span>
+          <h3>Medidas protetivas</h3>
+          <ul class="dash-list">
+            <li>Afastamento do agressor</li>
+            <li>Proibição de contato com a vítima</li>
+          </ul>
+        </article>
+
+        <article class="card card--blush reveal" style="--d:220">
+          <span class="card__kicker">Conhecimento técnico</span>
+          <h3>Tipos de violência</h3>
+          <ul class="chip-list">
+            <li>Física</li>
+            <li>Psicológica</li>
+            <li>Sexual</li>
+            <li>Patrimonial</li>
+            <li>Moral</li>
+          </ul>
+          <p class="card__note">Cinco formas de violência reconhecidas e tipificadas pela Lei Maria da Penha.</p>
+        </article>
+
+        <article class="card reveal" style="--d:300">
+          <span class="card__kicker">Ferramenta 02</span>
+          <h3>Direitos garantidos</h3>
+          <ul class="dash-list">
+            <li>Medidas protetivas de urgência</li>
+            <li>Atendimento especializado</li>
+            <li>Proteção física e psicológica</li>
+            <li>Garantia dos direitos trabalhistas</li>
+            <li>Assistência jurídica gratuita</li>
+          </ul>
+        </article>
+
+        <article class="card reveal" style="--d:380">
+          <span class="card__kicker">Ferramenta 03</span>
+          <h3>Punição e proteção da família</h3>
+          <ul class="dash-list">
+            <li>Proteção aos filhos e dependentes</li>
+            <li>Garantia do vínculo empregatício</li>
+            <li>Prisão preventiva do agressor</li>
+            <li>Responsabilização criminal</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 06 RESULTADOS E CONCLUSÃO ---------- -->
+  <section class="section" id="conclusao" data-label="Conclusão" aria-label="Página 6: Resultados e conclusão">
+    <div class="wrap">
+      <header class="band reveal">
+        <span class="band__num">06</span>
+        <h2>Resultados e conclusão</h2>
+        <span class="band__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="grid grid--end">
+        <article class="card reveal" style="--d:140">
+          <span class="card__kicker">Resultados</span>
+          <h3>Importância da Lei</h3>
+          <ul class="dash-list dash-list--strong">
+            <li><b>Ruptura do Silêncio</b> Transformou a violência doméstica de um “problema privado” em responsabilidade pública e estatal.</li>
+            <li><b>Proteção da Vida</b> Principal instrumento jurídico para prevenir o feminicídio.</li>
+            <li><b>Empoderamento Feminino</b> Encoraja as vítimas a denunciarem, com amparo legal sólido.</li>
+            <li><b>Educação Social</b> Promove mudança de mentalidade e combate a cultura da violência.</li>
+            <li><b>Referência Mundial</b> Colocou o Brasil em destaque entre as legislações mais avançadas.</li>
+          </ul>
+        </article>
+
+        <article class="card reveal" style="--d:240">
+          <span class="card__kicker">Desafios</span>
+          <h3>Ainda há muito a fazer</h3>
+          <ul class="dash-list">
+            <li><b>Subnotificação:</b> medo, dependência econômica ou vergonha de denunciar.</li>
+            <li><b>Falhas na proteção imediata:</b> medidas protetivas demoradas ou não cumpridas.</li>
+            <li><b>Formação e preconceito:</b> profissionais sem treinamento contínuo e culpabilização da vítima.</li>
+            <li><b>Recursos e mora processual:</b> escassez de abrigos, apoio psicológico e processos longos.</li>
+          </ul>
+          <div class="case-note">
+            <span class="case-note__tag">Caso Júlia Gabriela</span>
+            <p>Registrou 10 boletins de ocorrência em cinco anos e teve apenas 1 das 3 medidas protetivas concedidas — o último pedido foi negado na véspera do crime.</p>
+          </div>
+        </article>
+      </div>
+
+      <footer class="closing reveal" style="--d:340">
+        <p class="closing__thanks">Obrigado!</p>
+        <p class="closing__name">Anna Luiza Miranda Araújo <span>·</span> Portfólio administrativo</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ INDICADOR LATERAL ============ -->
+<nav class="dots" id="dots" aria-label="Navegação por páginas"></nav>
+
+<!-- ============ CONTROLES ============ -->
+<div class="hud">
+  <div class="hud__page" aria-hidden="true">
+    <b id="pageNum">01</b><span>/</span><i id="pageTotal">06</i>
+  </div>
+
+  <div class="hud__controls">
+    <button class="ctrl ctrl--prev" id="prevBtn" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 15l-6-6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <span class="hud__hint">Use as setas do teclado, o scroll ou os botões</span>
+    <button class="ctrl ctrl--next" id="nextBtn" aria-label="Próxima página">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ============ MENU ============ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__inner">
+    <p class="menu__title">Navegação</p>
+    <ul class="menu__list" id="menuList"></ul>
+    <p class="menu__foot">Lei Maria da Penha · Lei nº 11.340/2006</p>
+  </div>
+</div>
+
+<p class="sr-only" role="status" aria-live="polite" id="live"></p>
+
+<noscript>
+  <style>
+    .loader{display:none}
+    .deck{position:static;height:auto}
+    .section{position:relative;opacity:1!important;visibility:visible!important;transform:none!important;filter:none!important;height:auto;min-height:auto;padding:80px 0}
+    .reveal{opacity:1!important;transform:none!important}
+    .dots,.hud,.menu{display:none!important}
+  </style>
+</noscript>
+
+<script src="js/main.js"></script>
+</body>
+</html>
